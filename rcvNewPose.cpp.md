@@ -1,17 +1,9 @@
 
 # rcvNewPose.cpp
 
-### Purpose of use: 
-
 1. Receive pose data of end-effector continuously from HoloLens and publish it as a pose msg.
-2. Subscribe joint state msg from 'CommandRobotMoveit' node and send its to
-The mapping data is scanned from HoloLens by spatial mapping. This data will be used for colliding object in Moveit! planning scene.
+2. Subscribe joint state msg from 'CommandRobotMoveit' node and send its joint position array to HoloLens continuously.
 
-Usage:
-```
-  g++ rcvMappingData.cpp -o rcvMdata
-  ./rcvMdata
-```
 In rcvMappingData.cpp, 
 1. TCP socket communication is used.
 2. Save the mapping data with .txt file.
