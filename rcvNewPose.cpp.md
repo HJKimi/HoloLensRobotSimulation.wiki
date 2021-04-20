@@ -1,7 +1,7 @@
 
 # rcvNewPose.cpp
 
-1. Receive pose data of end-effector continuously from HoloLens and publish it as a pose msg.
+### 1. Receive pose data of end-effector continuously from HoloLens and publish it as a pose msg.
 2. Subscribe joint state msg from 'CommandRobotMoveit' node and send its joint position array to HoloLens continuously.
 
 In rcvMappingData.cpp, 
